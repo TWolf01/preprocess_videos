@@ -56,7 +56,7 @@ Re-running is safe — any sample ID whose output files already exist gets skipp
 | `--batch_size` | `16` | WhisperX batch size |
 | `--partition` | `train` | `train`, `devel`, or `test` |
 | `--start_id` | `10000` | First sample ID — keeps clear of existing MUSE IDs |
-| `--output_dir` | `data/processed_tasks/youtube` | Where to write output |
+| `--output_dir` | `data/processed_tasks/youtube` | Where to write output. **Prefer pointing this at `data/processed_tasks/c2_muse_topic/` instead of a separate folder — using a different directory can cause problems with the loader.** |
 | `--partition_csv` | `data/processed_tasks/metadata/partition.csv` | Appended with new IDs after each run |
 | `--keep_audio` | off | Don't delete the temp audio file |
 
